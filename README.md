@@ -24,6 +24,10 @@ and then declare it in `projects.json`:
 Replace `project_name` with the folder name you made (exactly), and then replace `main_file_name` with the main file in the folder. <br>
 For example, `index.html`
 
+## Styling
+Currently, there is no styling for the site, but you can easily add a `style.css` or embedded css style in the `.html` files
+
+
 <br>
 
 **Thank You!!!** <br>
